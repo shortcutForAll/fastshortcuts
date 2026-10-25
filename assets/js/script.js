@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Devin Desktop',
+            path: '../devin-desktop/',
+            icon: '../../assets/icons/devin-desktop.svg',
+            description: 'Devin Desktop shortcuts: Enter steers a running turn, Cmd/Ctrl+Enter queues it, and Cmd/Ctrl+K opens the Agent Window palette.',
+            badge: 'New',
+            date: '2026-10-25'
+        },
+        {
             name: 'Tesseract',
             path: '../tesseract/',
             icon: '../../assets/icons/tesseract.svg',
