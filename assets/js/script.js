@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'DeepSeek Harness',
+            path: '../deepseek-harness/',
+            icon: '../../assets/icons/deepseek-harness.svg',
+            description: 'DeepSeek Harness shortcuts: Enter steers or queues, Cmd/Ctrl+Enter does the other, and Esc Esc stops the turn.',
+            badge: 'New',
+            date: '2026-11-01'
+        },
+        {
             name: 'Devin Desktop',
             path: '../devin-desktop/',
             icon: '../../assets/icons/devin-desktop.svg',
