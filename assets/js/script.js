@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Snipping Tool',
+            path: '../snipping-tool/',
+            icon: '../../assets/icons/snipping-tool.svg',
+            description: 'Snipping Tool shortcuts: Win+Shift+S snips on Windows. On Mac, Command-Shift-4 snips a region and Command-Shift-5 opens Screenshot.',
+            badge: 'New',
+            date: '2026-11-06'
+        },
+        {
             name: 'DeepSeek Harness',
             path: '../deepseek-harness/',
             icon: '../../assets/icons/deepseek-harness.svg',
