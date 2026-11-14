@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Trae IDE',
+            path: '../trae/',
+            icon: '../../assets/icons/trae.svg',
+            description: 'Trae IDE shortcuts: Ctrl/Cmd+U opens chat, Ctrl/Cmd+I inline AI, Tab accepts Cue, Ctrl+Alt+/ shows SOLO tools.',
+            badge: 'New',
+            date: '2026-11-14'
+        },
+        {
             name: 'Snipping Tool',
             path: '../snipping-tool/',
             icon: '../../assets/icons/snipping-tool.svg',
