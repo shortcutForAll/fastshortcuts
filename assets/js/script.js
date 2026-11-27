@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Kiro',
+            path: '../kiro/',
+            icon: '../../assets/icons/kiro.svg',
+            description: 'Kiro IDE and CLI shortcuts: Ctrl/Cmd+L opens chat, Shift+Tab enters plan mode, and Ctrl+J inserts a newline.',
+            badge: 'New',
+            date: '2026-11-27'
+        },
+        {
             name: 'Trae IDE',
             path: '../trae/',
             icon: '../../assets/icons/trae.svg',
