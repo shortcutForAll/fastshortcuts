@@ -1601,6 +1601,8 @@ footer {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto 1.25rem;
+    display: flex;
+    justify-content: center;
 }
 
 .search-container:has(+ .shortcut-ad) {
@@ -1616,8 +1618,9 @@ footer {
 }
 
 .shortcut-ad .adsbygoogle {
-    display: block;
-    width: 100%;
+    display: inline-block;
+    width: 728px;
+    height: 90px;
 }
 
 .search-box {

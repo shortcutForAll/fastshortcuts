@@ -748,7 +748,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // Windows / macOS tabs. Auto ads in the AdSense account must stay off,
 // or Google will add more units outside this slot.
 // Paste the Display ad unit id from AdSense (Ads → By ad unit) here.
-var SHORTCUT_AD_SLOT = '';
+var SHORTCUT_AD_SLOT = '5754370929';
 
 document.addEventListener('DOMContentLoaded', function () {
     var page = document.querySelector('main.shortcut-page');
@@ -763,11 +763,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var unit = document.createElement('ins');
     unit.className = 'adsbygoogle';
-    unit.style.display = 'block';
+    unit.style.display = 'inline-block';
+    unit.style.width = '728px';
+    unit.style.height = '90px';
     unit.setAttribute('data-ad-client', 'ca-pub-7205811381233329');
     unit.setAttribute('data-ad-slot', SHORTCUT_AD_SLOT);
-    unit.setAttribute('data-ad-format', 'auto');
-    unit.setAttribute('data-full-width-responsive', 'true');
     ad.appendChild(unit);
 
     var tabs = page.querySelector('.platform-tabs');
