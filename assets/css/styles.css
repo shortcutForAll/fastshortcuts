@@ -1596,6 +1596,30 @@ footer {
     margin: 0 auto 3rem;
 }
 
+/* One ad, same width as the search field. Height comes from the ad itself. */
+.shortcut-ad {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 1.25rem;
+}
+
+.search-container:has(+ .shortcut-ad) {
+    margin-bottom: 1.25rem;
+}
+
+.search-container:has(+ .shortcut-ad) .search-box {
+    margin-bottom: 0;
+}
+
+.shortcut-ad + .platform-tabs {
+    margin-top: 0;
+}
+
+.shortcut-ad .adsbygoogle {
+    display: block;
+    width: 100%;
+}
+
 .search-box {
     display: flex;
     gap: 1rem;

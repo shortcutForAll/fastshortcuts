@@ -743,3 +743,39 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 });
+
+// One manual ad on shortcut pages only, between the search field and the
+// Windows / macOS tabs. Auto ads in the AdSense account must stay off,
+// or Google will add more units outside this slot.
+// Paste the Display ad unit id from AdSense (Ads → By ad unit) here.
+var SHORTCUT_AD_SLOT = '';
+
+document.addEventListener('DOMContentLoaded', function () {
+    var page = document.querySelector('main.shortcut-page');
+    if (!page || !SHORTCUT_AD_SLOT || page.querySelector('.shortcut-ad')) return;
+
+    var search = page.querySelector('.search-container');
+    if (!search) return;
+
+    var ad = document.createElement('aside');
+    ad.className = 'shortcut-ad';
+    ad.setAttribute('aria-label', 'Advertisement');
+
+    var unit = document.createElement('ins');
+    unit.className = 'adsbygoogle';
+    unit.style.display = 'block';
+    unit.setAttribute('data-ad-client', 'ca-pub-7205811381233329');
+    unit.setAttribute('data-ad-slot', SHORTCUT_AD_SLOT);
+    unit.setAttribute('data-ad-format', 'auto');
+    unit.setAttribute('data-full-width-responsive', 'true');
+    ad.appendChild(unit);
+
+    var tabs = page.querySelector('.platform-tabs');
+    if (tabs) {
+        tabs.parentNode.insertBefore(ad, tabs);
+    } else {
+        search.insertAdjacentElement('afterend', ad);
+    }
+
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+});
