@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'T3 Code',
+            path: '../t3-code/',
+            icon: '../../assets/icons/t3-code.svg',
+            description: 'T3 Code shortcuts: Ctrl/Cmd+K opens the palette, Ctrl/Cmd+Shift+Enter sends a queued turn, and Shift+Enter inserts a newline.',
+            badge: 'New',
+            date: '2026-12-06'
+        },
+        {
             name: 'Kiro',
             path: '../kiro/',
             icon: '../../assets/icons/kiro.svg',
