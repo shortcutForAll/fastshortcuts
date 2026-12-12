@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Kilo Desktop',
+            path: '../kilo-desktop/',
+            icon: '../../assets/icons/kilo-desktop.svg',
+            description: 'Kilo Desktop shortcuts: Cmd+L focuses chat on Mac, Ctrl+Shift+L does that on Windows, and Shift+Tab switches agents.',
+            badge: 'New',
+            date: '2026-12-12'
+        },
+        {
             name: 'T3 Code',
             path: '../t3-code/',
             icon: '../../assets/icons/t3-code.svg',
