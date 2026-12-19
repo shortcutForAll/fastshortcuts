@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Qoder',
+            path: '../qoder/',
+            icon: '../../assets/icons/qoder.svg',
+            description: 'Qoder shortcuts: Cmd+N starts a desktop task, Cmd+L opens IDE chat, and the JetBrains plugin uses Cmd+Shift+L.',
+            badge: 'New',
+            date: '2026-12-19'
+        },
+        {
             name: 'Kilo Desktop',
             path: '../kilo-desktop/',
             icon: '../../assets/icons/kilo-desktop.svg',
