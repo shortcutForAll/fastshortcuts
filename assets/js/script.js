@@ -353,6 +353,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // All shortcut pages with metadata (ordered by date - newest first)
     const allShortcuts = [
         {
+            name: 'Notepad++',
+            path: '../notepad-plus-plus/',
+            icon: '../../assets/icons/notepad-plus-plus.svg',
+            description: 'Notepad++ Windows shortcuts: Ctrl+Shift+L deletes a line, Ctrl+Q toggles a comment, and Alt+Shift+arrows start column mode.',
+            badge: 'New',
+            date: '2026-12-26'
+        },
+        {
             name: 'Qoder',
             path: '../qoder/',
             icon: '../../assets/icons/qoder.svg',
