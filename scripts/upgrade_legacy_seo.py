@@ -40,7 +40,7 @@ PAGES = {
         "about_category": "OperatingSystem",
         "about_os": "Windows 10, Windows 11",
         "about_url": "https://www.microsoft.com/windows",
-        "intro": "Every essential <strong>Windows</strong> keyboard shortcut in one searchable cheat sheet—from Win+E and Snap Assist to virtual desktops, File Explorer, and PowerShell. Sourced from <a href=\"https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-d463204e-9988-4b68-0ac9-1b0a5a8b5270\" target=\"_blank\" rel=\"noopener\">Microsoft's official Windows shortcut documentation</a>.",
+        "intro": "Every essential <strong>Windows</strong> keyboard shortcut in one searchable cheat sheet—from Win+E and Snap Assist to virtual desktops, File Explorer, and PowerShell. Sourced from <a href=\"https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows\" target=\"_blank\" rel=\"noopener\">Microsoft's official Windows shortcut documentation</a>.",
         "seo_h2": "Why Windows Shortcuts Matter (2026)",
         "seo_p": "The Windows key unlocks hundreds of actions: Win+←/→ snaps windows, Win+Ctrl+D creates virtual desktops, Win+V opens clipboard history. Learning 20 shortcuts replaces minutes of mouse navigation daily. Also see our <a href=\"../chrome/\">Chrome</a>, <a href=\"../excel/\">Excel</a>, and <a href=\"../vscode/\">VS Code</a> guides.",
         "faqs": [
@@ -238,7 +238,7 @@ PAGES = {
         "about_category": "BusinessApplication",
         "about_os": "Windows, macOS",
         "about_url": "https://www.microsoft.com/microsoft-365/excel",
-        "intro": "Master <strong>Microsoft Excel</strong> with 100+ keyboard shortcuts for formulas, navigation, formatting, and data analysis. Windows and Mac bindings side-by-side, from <a href=\"https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798f9aa-842a-4753-a996-39637648c272\" target=\"_blank\" rel=\"noopener\">Microsoft's official Excel shortcut reference</a>.",
+        "intro": "Master <strong>Microsoft Excel</strong> with 100+ keyboard shortcuts for formulas, navigation, formatting, and data analysis. Windows and Mac bindings side-by-side, from <a href=\"https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel\" target=\"_blank\" rel=\"noopener\">Microsoft's official Excel shortcut reference</a>.",
         "seo_h2": "Why Excel Shortcuts Matter (2026)",
         "seo_p": "Ctrl/Cmd+Arrow keys jump to data boundaries, F2 edits a cell, Alt+= runs AutoSum, and Ctrl/Cmd+Shift+L toggles filters. Spreadsheet power users save hours weekly. Also see <a href=\"../google-sheets/\">Google Sheets</a> and <a href=\"../windows/\">Windows</a> shortcuts.",
         "faqs": [
@@ -249,7 +249,7 @@ PAGES = {
         ],
         "related": "Google Sheets • Windows • Gmail • Outlook",
         "related_links": [("../google-sheets/", "Google Sheets"), ("../windows/", "Windows"), ("../gmail/", "Gmail"), ("../outlook/", "Outlook")],
-        "official": "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798f9aa-842a-4753-a996-39637648c272",
+        "official": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
     },
     "gmail": {
         "title": "Gmail Keyboard Shortcuts 2026 | Complete Cheat Sheet for Web & Desktop",
@@ -282,7 +282,7 @@ PAGES = {
         "about_category": "BusinessApplication",
         "about_os": "Windows, macOS, Web",
         "about_url": "https://www.microsoft.com/microsoft-365/outlook",
-        "intro": "Master <strong>Microsoft Outlook</strong> with every essential keyboard shortcut—email, calendar, contacts, and search. From <a href=\"https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-outlook-dced2ace-2eff-4a40-a034-454377174117\" target=\"_blank\" rel=\"noopener\">Microsoft's official Outlook shortcut reference</a>.",
+        "intro": "Master <strong>Microsoft Outlook</strong> with every essential keyboard shortcut—email, calendar, contacts, and search. From <a href=\"https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook\" target=\"_blank\" rel=\"noopener\">Microsoft's official Outlook shortcut reference</a>.",
         "seo_h2": "Why Outlook Shortcuts Matter (2026)",
         "seo_p": "Ctrl/Cmd+N composes new mail, Ctrl/Cmd+Enter sends, Ctrl/Cmd+Shift+M creates a meeting, and Ctrl/Cmd+1/2/3 switches between Mail, Calendar, and Contacts. Enterprise users process hundreds of emails daily—shortcuts are non-negotiable. See also <a href=\"../gmail/\">Gmail</a> and <a href=\"../microsoft-teams/\">Microsoft Teams</a>.",
         "faqs": [
@@ -293,7 +293,7 @@ PAGES = {
         ],
         "related": "Gmail • Microsoft Teams • Zoom • Windows",
         "related_links": [("../gmail/", "Gmail"), ("../microsoft-teams/", "Microsoft Teams"), ("../zoom/", "Zoom"), ("../windows/", "Windows")],
-        "official": "https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-outlook-dced2ace-2eff-4a40-a034-454377174117",
+        "official": "https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook",
     },
     "microsoft-teams": {
         "title": "Microsoft Teams Keyboard Shortcuts 2026 | Complete Cheat Sheet",
@@ -304,7 +304,7 @@ PAGES = {
         "about_category": "BusinessApplication",
         "about_os": "Windows, macOS, Web",
         "about_url": "https://www.microsoft.com/microsoft-teams",
-        "intro": "Every essential <strong>Microsoft Teams</strong> keyboard shortcut—meetings, chat, calls, and navigation. From <a href=\"https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-microsoft-teams-3e173951-6394-4a69-8873-3708023a5c55\" target=\"_blank\" rel=\"noopener\">Microsoft's official Teams shortcut list</a>.",
+        "intro": "Every essential <strong>Microsoft Teams</strong> keyboard shortcut—meetings, chat, calls, and navigation. From <a href=\"https://support.microsoft.com/en-us/accessibility/teams/keyboard-shortcuts-for-microsoft-teams\" target=\"_blank\" rel=\"noopener\">Microsoft's official Teams shortcut list</a>.",
         "seo_h2": "Why Microsoft Teams Shortcuts Matter (2026)",
         "seo_p": "Ctrl/Cmd+E opens search, Ctrl/Cmd+N starts a new chat, Ctrl/Cmd+Shift+M toggles mute in meetings, and Ctrl/Cmd+Shift+O toggles video. Enterprise Teams users live in the app all day—shortcuts cut friction on every call. Compare with <a href=\"../zoom/\">Zoom</a> and <a href=\"../slack/\">Slack</a>.",
         "faqs": [
@@ -315,7 +315,7 @@ PAGES = {
         ],
         "related": "Zoom • Slack • Outlook • Zoom",
         "related_links": [("../zoom/", "Zoom"), ("../slack/", "Slack"), ("../outlook/", "Outlook"), ("../gmail/", "Gmail")],
-        "official": "https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-microsoft-teams-3e173951-6394-4a69-8873-3708023a5c55",
+        "official": "https://support.microsoft.com/en-us/accessibility/teams/keyboard-shortcuts-for-microsoft-teams",
     },
     "obs-studio": {
         "title": "OBS Studio Keyboard Shortcuts 2026 | Complete Cheat Sheet for Streamers",
